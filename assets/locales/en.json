@@ -338,7 +338,7 @@
     "type": "text",
     "placeholders": {}
   },
-  "What'sNewDetails1": "۞ Added the feature to copy or share multiple verses.\n۞ Fixed notification issues.",
+  "What'sNewDetails1": "۞ Added a Dictionary tab to search Lisan al-Arab, al-Qamus al-Muhit, al-Sihah, al-Mu'jam al-Wasit and Asas al-Balagha.\n۞ Understands your questions and saves previous conversations.\n۞ Text inside brackets is now color-highlighted.",
   "@What'sNewDetails1": {
     "type": "text",
     "placeholders": {}

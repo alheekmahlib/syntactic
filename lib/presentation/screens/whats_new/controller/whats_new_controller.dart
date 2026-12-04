@@ -1,5 +1,5 @@
-import 'package:flutter/material.dart';
 import 'package:get/get.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '/presentation/screens/whats_new/controller/extensions/whats_new_getters.dart';
 import '/presentation/screens/whats_new/controller/whats_new_state.dart';
@@ -56,7 +56,7 @@ class WhatsNewController extends GetxController {
 
   List<Map<String, dynamic>> whatsNewList = [
     {
-      'index': 3,
+      'index': 4,
       'title': "",
       'details': "What'sNewDetails1",
       'imagePath': '',
