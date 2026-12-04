@@ -1,7 +1,7 @@
 import 'package:expansion_tile_card/expansion_tile_card.dart';
+import 'package:flutter/material.dart';
 import 'package:gap/gap.dart';
 import 'package:get/get.dart';
-import 'package:material_ui/material_ui.dart';
 
 import '../utils/helpers/app_text_styles.dart';
 import 'widgets.dart';

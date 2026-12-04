@@ -1,7 +1,7 @@
 import 'dart:developer';
 
+import 'package:flutter/material.dart';
 import 'package:get/get.dart';
-import 'package:material_ui/material_ui.dart';
 import 'package:pie_menu/pie_menu.dart';
 
 import '/core/utils/constants/extensions/svg_extensions.dart';

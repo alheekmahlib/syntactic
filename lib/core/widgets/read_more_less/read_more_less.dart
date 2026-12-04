@@ -1,4 +1,4 @@
-import 'package:material_ui/material_ui.dart';
+import 'package:flutter/material.dart';
 
 import '../../utils/helpers/app_text_styles.dart';
 import 'expandable_text.dart';

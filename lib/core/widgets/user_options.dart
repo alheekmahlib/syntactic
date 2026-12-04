@@ -1,5 +1,5 @@
+import 'package:flutter/material.dart';
 import 'package:get/get.dart';
-import 'package:material_ui/material_ui.dart';
 import 'package:nahawi/core/utils/constants/extensions/launch_alheekmah_url_extension.dart';
 
 import '/core/utils/constants/extensions/contact_us_extension.dart';

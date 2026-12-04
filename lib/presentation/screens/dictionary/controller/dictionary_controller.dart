@@ -1,8 +1,8 @@
 import 'dart:developer';
 
+import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:get/get.dart';
-import 'package:material_ui/material_ui.dart';
 import 'package:nahawi/core/utils/constants/extensions/custom_error_snack_bar.dart';
 import 'package:share_plus/share_plus.dart';
 

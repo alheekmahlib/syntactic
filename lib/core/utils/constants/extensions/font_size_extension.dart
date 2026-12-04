@@ -2,10 +2,10 @@ import 'package:another_xlider/another_xlider.dart';
 import 'package:another_xlider/models/handler.dart';
 import 'package:another_xlider/models/handler_animation.dart';
 import 'package:another_xlider/models/trackbar.dart';
+import 'package:flutter/material.dart';
 import 'package:flutter_svg/svg.dart';
 import 'package:get/get.dart';
 import 'package:get_storage/get_storage.dart';
-import 'package:material_ui/material_ui.dart';
 import 'package:nahawi/core/utils/constants/svg_constants.dart';
 
 import '/core/utils/constants/extensions/svg_extensions.dart';

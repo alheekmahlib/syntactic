@@ -1,7 +1,7 @@
+import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 import 'package:get_storage/get_storage.dart';
 import 'package:infinite_scroll_pagination/infinite_scroll_pagination.dart';
-import 'package:material_ui/material_ui.dart';
 
 import '../../all_books/data/models/books_model.dart';
 import '../../all_books/data/models/page_model.dart';

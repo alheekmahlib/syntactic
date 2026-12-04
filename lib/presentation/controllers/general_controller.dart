@@ -1,6 +1,6 @@
 import 'package:arabic_numbers/arabic_numbers.dart';
+import 'package:flutter/material.dart';
 import 'package:get/get.dart';
-import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import '../../core/services/services_locator.dart';

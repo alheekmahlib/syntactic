@@ -1,5 +1,5 @@
+import 'package:flutter/material.dart';
 import 'package:get/get.dart';
-import 'package:material_ui/material_ui.dart';
 
 import '/core/services/services_locator.dart';
 import '/core/utils/helpers/app_text_styles.dart';

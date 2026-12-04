@@ -1,4 +1,4 @@
-import 'package:material_ui/material_ui.dart';
+import 'package:flutter/material.dart';
 
 /// Colors of the dictionary tab, taken from the app theme so it follows
 /// light/dark: cream page, tan label/chips, brown text, soft container.

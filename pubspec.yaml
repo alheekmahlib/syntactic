@@ -71,6 +71,7 @@ dependencies:
   url_launcher: ^6.3.3
 
 
+  material: any
 dev_dependencies:
   build_runner: ^2.4.13
   drift_dev: ^2.21.0

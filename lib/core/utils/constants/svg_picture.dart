@@ -1,5 +1,5 @@
 import 'package:flutter_svg/svg.dart';
-import 'package:material_ui/material_ui.dart';
+import 'package:flutter/material.dart';
 
 bookCover(BuildContext context, {int? index, double? height, double? width}) {
   return SvgPicture.asset(

@@ -1,7 +1,7 @@
+import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:gap/gap.dart';
 import 'package:get/get.dart';
-import 'package:material_ui/material_ui.dart';
 
 import '/core/utils/constants/extensions/html_text_span_extension.dart';
 import '/core/utils/constants/svg_picture.dart';

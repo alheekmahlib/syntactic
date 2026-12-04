@@ -1,4 +1,4 @@
-import 'package:material_ui/material_ui.dart';
+import 'package:flutter/material.dart';
 
 import '/presentation/screens/all_books/controller/audio/extensions/audio_getters.dart';
 import '../../../../../core/widgets/seek_bar.dart';

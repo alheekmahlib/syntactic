@@ -1,6 +1,6 @@
+import 'package:flutter/material.dart';
 import 'package:gap/gap.dart';
 import 'package:get/get.dart';
-import 'package:material_ui/material_ui.dart';
 
 import '/presentation/screens/audio_player/extensions/audio_download_extension.dart';
 import '../../../../core/utils/helpers/app_text_styles.dart';

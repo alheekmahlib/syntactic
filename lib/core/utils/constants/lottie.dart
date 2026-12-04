@@ -1,5 +1,5 @@
 import 'package:lottie/lottie.dart';
-import 'package:material_ui/material_ui.dart';
+import 'package:flutter/material.dart';
 
 Widget loading({double? width, double? height}) {
   return Lottie.asset('assets/lottie/splash_loading.json',

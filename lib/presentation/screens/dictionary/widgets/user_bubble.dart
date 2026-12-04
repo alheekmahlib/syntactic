@@ -1,4 +1,4 @@
-import 'package:material_ui/material_ui.dart';
+import 'package:flutter/material.dart';
 
 import '../../../../core/utils/helpers/app_text_styles.dart';
 import '../data/models/chat_models.dart';

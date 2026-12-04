@@ -1,7 +1,7 @@
 import 'package:get/get.dart';
 import 'package:html/dom.dart' as dom;
 import 'package:html/parser.dart' as html_parser;
-import 'package:material_ui/material_ui.dart';
+import 'package:flutter/material.dart';
 
 extension HtmlTextSpanExtension on String {
   List<TextSpan> buildTextSpansFromHtml() {
