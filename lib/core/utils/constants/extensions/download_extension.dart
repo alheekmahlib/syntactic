@@ -68,7 +68,7 @@ extension DownloadExtension on Object {
 
       // معالجة نتيجة التنزيل
       // Handle download result
-      return result.fold(
+      return await result.fold(
         (failure) {
           final errorMessage = 'Error downloading file: ${failure.message}';
           log(errorMessage, name: 'DownloadExtension');
@@ -153,7 +153,7 @@ extension DownloadExtension on Object {
 
       // معالجة نتيجة التنزيل
       // Handle download result
-      return result.fold(
+      return await result.fold(
         (failure) {
           final errorMessage =
               'Error downloading file as bytes: ${failure.message}';

@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:nahawi/core/utils/constants/extensions/svg_extensions.dart';
 
 import '../../../../core/utils/constants/lottie.dart';

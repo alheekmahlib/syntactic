@@ -1,7 +1,7 @@
-import 'package:flutter/material.dart';
 import 'package:flutter_svg/svg.dart';
 import 'package:get/get.dart';
-import 'package:hijri/hijri_calendar.dart';
+import 'package:hijri_date/hijri.dart' as hijri;
+import 'package:material_ui/material_ui.dart';
 
 import '/core/services/services_locator.dart';
 import '/core/utils/helpers/app_text_styles.dart';
@@ -15,7 +15,7 @@ class HijriDate extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    var today = HijriCalendar.now();
+    var today = hijri.HijriDate.now();
     final general = sl<GeneralController>();
     general.updateGreeting();
     return Stack(

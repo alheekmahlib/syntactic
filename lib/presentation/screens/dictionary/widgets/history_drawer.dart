@@ -1,5 +1,5 @@
-import 'package:flutter/material.dart';
 import 'package:get/get.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../../../../core/utils/helpers/app_text_styles.dart';
 import '../controller/dictionary_controller.dart';
@@ -87,11 +87,12 @@ class HistoryDrawer extends StatelessWidget {
                             ),
                             trailing: IconButton(
                               tooltip: 'dictionaryDeleteChat'.tr,
-                              onPressed: () => controller.deleteSession(session),
+                              onPressed: () =>
+                                  controller.deleteSession(session),
                               icon: Icon(Icons.delete_outline,
                                   size: 20,
-                                  color: context.dictBrown
-                                      .withValues(alpha: 0.6)),
+                                  color:
+                                      context.dictBrown.withValues(alpha: 0.6)),
                             ),
                           ),
                         ),

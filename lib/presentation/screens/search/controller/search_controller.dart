@@ -1,8 +1,8 @@
 import 'dart:developer';
 
-import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 import 'package:infinite_scroll_pagination/infinite_scroll_pagination.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '/core/utils/constants/extensions/highlight_extension.dart';
 import '/presentation/screens/all_books/controller/books_controller.dart';
@@ -25,9 +25,9 @@ class SearchControllers extends GetxController
   void onInit() {
     state.pagingController = PagingController<int, PageContent>(
       getNextPageKey: (state) {
-        final lastPage = state.pages?.lastOrNull;
+        final lastPage = state.pages.lastOrNull;
         if (lastPage != null && lastPage.length < 5) return null;
-        return (state.keys?.length ?? 0);
+        return state.keys.length;
       },
       fetchPage: (pageKey) => processNextBatch(5),
     );

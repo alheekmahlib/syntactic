@@ -1,5 +1,5 @@
-import 'package:flutter/material.dart';
 import 'package:gap/gap.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '/core/utils/constants/extensions/svg_extensions.dart';
 import '../../../core/utils/constants/svg_constants.dart';

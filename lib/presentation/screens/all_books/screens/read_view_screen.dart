@@ -1,7 +1,7 @@
-import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:gap/gap.dart';
 import 'package:get/get.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:nahawi/core/utils/constants/extensions/extensions.dart';
 import 'package:nahawi/core/utils/constants/extensions/highlight_extension.dart';
 import 'package:nahawi/core/utils/constants/extensions/html_text_span_extension.dart';

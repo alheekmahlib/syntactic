@@ -1,5 +1,5 @@
-import 'package:flutter/material.dart';
 import 'package:get/get.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../../../../core/utils/helpers/app_text_styles.dart';
 import '../controller/dictionary_controller.dart';
@@ -50,7 +50,8 @@ class InputBar extends StatelessWidget {
                     ),
                   )
                 : IconButton(
-                    onPressed: () => controller.ask(controller.state.input.text),
+                    onPressed: () =>
+                        controller.ask(controller.state.input.text),
                     style: IconButton.styleFrom(
                       backgroundColor: context.dictBrown,
                       shape: RoundedRectangleBorder(

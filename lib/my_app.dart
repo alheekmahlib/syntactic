@@ -1,6 +1,6 @@
-import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:get/get.dart';
+import 'package:material_ui/material_ui.dart';
 
 import 'core/utils/helpers/languages/app_constants.dart';
 import 'core/utils/helpers/languages/localization_controller.dart';

@@ -1,7 +1,7 @@
 import 'dart:developer';
 
-import 'package:flutter/material.dart';
 import 'package:get/get.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:pie_menu/pie_menu.dart';
 
 import '/core/utils/constants/extensions/svg_extensions.dart';
@@ -97,16 +97,20 @@ class SelectMenu extends StatelessWidget {
               ? bookmarkCtrl.removeBookmark(book.bookNumber, chapterNumber)
               : bookmarkCtrl
                   .addBookmark(
-                    book.bookName,
-                    chapters.chapterTitle!,
-                    poem.firstPoem!,
-                    chapterNumber,
-                    book.bookNumber,
-                    book.bookType,
-                    poemNumber,
-                  )
-                  .then((value) => context
-                      .showCustomErrorSnackBar('addBookmark'.tr, isDone: true));
+                  book.bookName,
+                  chapters.chapterTitle!,
+                  poem.firstPoem!,
+                  chapterNumber,
+                  book.bookNumber,
+                  book.bookType,
+                  poemNumber,
+                )
+                  .then((value) {
+                  if (context.mounted) {
+                    context.showCustomErrorSnackBar('addBookmark'.tr,
+                        isDone: true);
+                  }
+                });
           log('bookCtrl.bookNumber.value ${book.bookNumber}');
           bookmarkCtrl.update();
         }, svgPath: SvgPath.svgBookmark),

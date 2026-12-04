@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../../../../core/utils/helpers/app_text_styles.dart';
 import '../data/models/chat_models.dart';
@@ -29,7 +29,8 @@ class UserBubble extends StatelessWidget {
         ),
         child: Text(
           message.text,
-          style: AppTextStyles.titleSmall(color: context.dictPage, fontSize: 14),
+          style:
+              AppTextStyles.titleSmall(color: context.dictPage, fontSize: 14),
         ),
       ),
     );

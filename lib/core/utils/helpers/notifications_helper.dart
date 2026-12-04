@@ -1,7 +1,7 @@
 import 'dart:developer' show log;
 
 import 'package:awesome_notifications/awesome_notifications.dart';
-import 'package:flutter/material.dart' show Colors;
+import 'package:material_ui/material_ui.dart' show Colors;
 
 import '../../widgets/local_notification/controller/local_notifications_controller.dart';
 

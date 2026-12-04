@@ -1,9 +1,9 @@
 import 'dart:developer' show log;
 import 'dart:io' show File;
 
-import 'package:flutter/material.dart' show RenderBox, BuildContext;
 import 'package:flutter/services.dart'
     show rootBundle, ByteData, Uint8List, Offset;
+import 'package:material_ui/material_ui.dart' show RenderBox, BuildContext;
 import 'package:path_provider/path_provider.dart' show getTemporaryDirectory;
 import 'package:share_plus/share_plus.dart';
 
@@ -28,31 +28,34 @@ extension ShareAppExtension on void {
         return;
       }
 
-      // الحصول على معلومات موقع المشاركة - Get share position information
-      final box = context.findRenderObject() as RenderBox?;
-      if (box == null) {
-        log('RenderBox is null, cannot determine share position origin.',
+      if (context.mounted) {
+        // الحصول على معلومات موقع المشاركة - Get share position information
+        final box = context.findRenderObject() as RenderBox?;
+        if (box == null) {
+          log('RenderBox is null, cannot determine share position origin.',
+              name: 'ShareAppExtension');
+          return;
+        }
+
+        // نص وصورة للمشاركة - Text and image for sharing
+        final shareText =
+            'تطبيق "نحويّ : النحو العربي" تطبيق يحتوي على العديد من كتب النحو العربي.\n\nللتحميل:\n${ApiConstants.downloadAppUrl}nahawi';
+        final xFile = XFile(file.path);
+
+        log('محاولة مشاركة الملف: ${file.path}', name: 'ShareAppExtension');
+        log('هل الملف موجود: ${await file.exists()}',
             name: 'ShareAppExtension');
-        return;
+
+        // إعداد معلمات المشاركة - Setup share parameters
+        final params = ShareParams(
+          text: shareText,
+          files: [xFile],
+          sharePositionOrigin: box.localToGlobal(Offset.zero) & box.size,
+        );
+
+        // مشاركة المحتوى - Share content
+        await SharePlus.instance.share(params);
       }
-
-      // نص وصورة للمشاركة - Text and image for sharing
-      final shareText =
-          'تطبيق "نحويّ : النحو العربي" تطبيق يحتوي على العديد من كتب النحو العربي.\n\nللتحميل:\n${ApiConstants.downloadAppUrl}nahawi';
-      final xFile = XFile(file.path);
-
-      log('محاولة مشاركة الملف: ${file.path}', name: 'ShareAppExtension');
-      log('هل الملف موجود: ${await file.exists()}', name: 'ShareAppExtension');
-
-      // إعداد معلمات المشاركة - Setup share parameters
-      final params = ShareParams(
-        text: shareText,
-        files: [xFile],
-        sharePositionOrigin: box.localToGlobal(Offset.zero) & box.size,
-      );
-
-      // مشاركة المحتوى - Share content
-      await SharePlus.instance.share(params);
     } catch (e) {
       log('حدث خطأ أثناء مشاركة التطبيق: $e', name: 'ShareAppExtension');
 
