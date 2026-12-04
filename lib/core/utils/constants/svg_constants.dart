@@ -10,6 +10,10 @@ class SvgPath {
   /// assets/svg/alheekmah_logo.svg
   static const String svgAlheekmahLogo = "assets/svg/alheekmah_logo.svg";
 
+  /// Assets for svgAlmujamIcon
+  /// assets/svg/almujam_icon.svg
+  static const String svgAlmujamIcon = "assets/svg/almujam_icon.svg";
+
   /// Assets for svgArrowBack
   /// assets/svg/arrow_back.svg
   static const String svgArrowBack = "assets/svg/arrow_back.svg";
@@ -49,6 +53,10 @@ class SvgPath {
   /// Assets for svgCopy
   /// assets/svg/copy.svg
   static const String svgCopy = "assets/svg/copy.svg";
+
+  /// Assets for svgDictionaryTab
+  /// assets/svg/dictionary_tab.svg
+  static const String svgDictionaryTab = "assets/svg/dictionary_tab.svg";
 
   /// Assets for svgFontSize
   /// assets/svg/font_size.svg

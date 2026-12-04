@@ -51,3 +51,16 @@ app.*.map.json
 /android/appgallery-sign.zip
 /android/appgallery-sign-*.zip
 /android/pepk.jar
+
+# dictionary
+tools/dictionary_db/dictionary.db
+tools/dictionary_db/dictionary.db.zip
+tools/dictionary_db/*.parquet
+tools/dictionary_db/cache/
+tools/dictionary_db/__pycache__/
+
+# worker
+worker/node_modules/
+worker/.wrangler/
+.dev.vars
+.env

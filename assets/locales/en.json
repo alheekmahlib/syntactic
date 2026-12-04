@@ -63,6 +63,7 @@
     "placeholders": {}
   },
   "home": "Home",
+  "dictionary": "Dictionary",
   "@home": {
     "type": "text",
     "placeholders": {}
@@ -461,6 +462,131 @@
   },
   "shareOptions": "Sharing Options",
   "@shareOptions": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "dictionaryAskTitle": "Ask the Dictionary",
+  "@dictionaryAskTitle": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "dictionaryAskSubtitle": "Type a word or a question, and the dictionary text will be shown to you exactly as it is",
+  "@dictionaryAskSubtitle": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "dictionaryInputHint": "Ask about a word or a meaning…",
+  "@dictionaryInputHint": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "dictionaryConversations": "Conversations",
+  "@dictionaryConversations": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "dictionaryNewChat": "New Conversation",
+  "@dictionaryNewChat": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "dictionaryToday": "Today",
+  "@dictionaryToday": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "dictionaryYesterday": "Yesterday",
+  "@dictionaryYesterday": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "dictionaryOlder": "Older",
+  "@dictionaryOlder": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "dictionaryShowFull": "Show Full Entry",
+  "@dictionaryShowFull": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "dictionaryShowLess": "Show Less",
+  "@dictionaryShowLess": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "dictionaryShare": "Share",
+  "@dictionaryShare": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "dictionaryNotFound": "I couldn't find a matching entry in the available dictionaries. Try another word, or write it in its original form.",
+  "@dictionaryNotFound": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "dictionaryError": "An error occurred while searching, please try again.",
+  "@dictionaryError": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "dictionaryOfflineMode": "Local Search",
+  "@dictionaryOfflineMode": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "dictionaryNoHistory": "No saved conversations yet",
+  "@dictionaryNoHistory": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "dictionaryDeleteChat": "Delete Conversation",
+  "@dictionaryDeleteChat": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "dictionaryInstallTitle": "Dictionaries Database",
+  "@dictionaryInstallTitle": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "dictionaryInstallBody": "To use this section you need to download the dictionaries database once (about 30 MB); it then works offline.",
+  "@dictionaryInstallBody": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "dictionaryInstallButton": "Download the Database",
+  "@dictionaryInstallButton": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "dictionaryInstalling": "Downloading…",
+  "@dictionaryInstalling": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "dictionaryInstallError": "Download failed. Check your connection and try again.",
+  "@dictionaryInstallError": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "dictionarySuggestion1": "Meaning of the word «الفؤاد»",
+  "@dictionarySuggestion1": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "dictionarySuggestion2": "The difference between «الجود» and «الكرم»",
+  "@dictionarySuggestion2": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "dictionarySuggestion3": "The root of «علم»",
+  "@dictionarySuggestion3": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "dictionarySuggestion4": "What is the origin of «مدرسة»?",
+  "@dictionarySuggestion4": {
     "type": "text",
     "placeholders": {}
   }

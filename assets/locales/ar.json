@@ -63,6 +63,7 @@
     "placeholders": {}
   },
   "home": "الرئيسية",
+  "dictionary": "المعجم",
   "@home": {
     "type": "text",
     "placeholders": {}
@@ -461,6 +462,131 @@
   },
   "shareOptions": "خيارات المشاركة",
   "@shareOptions": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "dictionaryAskTitle": "اسأل المعجم",
+  "@dictionaryAskTitle": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "dictionaryAskSubtitle": "اكتب كلمة أو سؤالاً، وأعرض لك نصّ المعجم كما هو",
+  "@dictionaryAskSubtitle": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "dictionaryInputHint": "اسأل عن كلمة أو معنى…",
+  "@dictionaryInputHint": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "dictionaryConversations": "المحادثات",
+  "@dictionaryConversations": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "dictionaryNewChat": "محادثة جديدة",
+  "@dictionaryNewChat": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "dictionaryToday": "اليوم",
+  "@dictionaryToday": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "dictionaryYesterday": "أمس",
+  "@dictionaryYesterday": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "dictionaryOlder": "أقدم",
+  "@dictionaryOlder": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "dictionaryShowFull": "عرض المدخل كاملاً",
+  "@dictionaryShowFull": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "dictionaryShowLess": "تصغير",
+  "@dictionaryShowLess": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "dictionaryShare": "مشاركة",
+  "@dictionaryShare": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "dictionaryNotFound": "لم أجد مدخلاً مطابقاً في المعاجم المتاحة. جرّب كلمة أخرى أو اكتبها بصيغتها الأصلية.",
+  "@dictionaryNotFound": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "dictionaryError": "حدث خطأ أثناء البحث، حاول مرة أخرى.",
+  "@dictionaryError": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "dictionaryOfflineMode": "بحث محلي",
+  "@dictionaryOfflineMode": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "dictionaryNoHistory": "لا توجد محادثات محفوظة بعد",
+  "@dictionaryNoHistory": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "dictionaryDeleteChat": "حذف المحادثة",
+  "@dictionaryDeleteChat": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "dictionaryInstallTitle": "قاعدة المعاجم",
+  "@dictionaryInstallTitle": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "dictionaryInstallBody": "لاستخدام هذا القسم يلزم تنزيل قاعدة المعاجم مرة واحدة (حوالي 30 ميغابايت) وتعمل بعدها دون إنترنت.",
+  "@dictionaryInstallBody": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "dictionaryInstallButton": "تنزيل القاعدة",
+  "@dictionaryInstallButton": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "dictionaryInstalling": "جارٍ التنزيل…",
+  "@dictionaryInstalling": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "dictionaryInstallError": "تعذّر التنزيل. تحقق من الاتصال ثم أعد المحاولة.",
+  "@dictionaryInstallError": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "dictionarySuggestion1": "معنى كلمة «الفؤاد»",
+  "@dictionarySuggestion1": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "dictionarySuggestion2": "الفرق بين الجود والكرم",
+  "@dictionarySuggestion2": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "dictionarySuggestion3": "جذر «علم»",
+  "@dictionarySuggestion3": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "dictionarySuggestion4": "ما أصل «مدرسة»؟",
+  "@dictionarySuggestion4": {
     "type": "text",
     "placeholders": {}
   }

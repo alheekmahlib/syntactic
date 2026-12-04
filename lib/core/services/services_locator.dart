@@ -10,6 +10,7 @@ import '../../presentation/controllers/onboarding_controller.dart';
 import '../../presentation/controllers/splash_screen_controller.dart';
 import '../../presentation/screens/all_books/controller/audio/audio_controller.dart';
 import '../../presentation/screens/all_books/controller/books_controller.dart';
+import '../../presentation/screens/dictionary/controller/dictionary_controller.dart';
 import '../../presentation/screens/search/controller/search_controller.dart';
 import '../../presentation/screens/whats_new/controller/whats_new_controller.dart';
 import '../widgets/local_notification/controller/local_notifications_controller.dart';
@@ -43,6 +44,9 @@ class ServicesLocator {
 
     sl.registerLazySingleton<AudioController>(
         () => Get.put<AudioController>(AudioController(), permanent: true));
+
+    sl.registerLazySingleton<DictionaryController>(() =>
+        Get.put<DictionaryController>(DictionaryController(), permanent: true));
 
     sl.registerLazySingleton<SearchControllers>(
         () => Get.put<SearchControllers>(SearchControllers(), permanent: true));

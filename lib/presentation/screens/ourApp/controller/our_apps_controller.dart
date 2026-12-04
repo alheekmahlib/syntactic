@@ -2,9 +2,9 @@ import 'dart:convert';
 import 'dart:developer' show log;
 
 import 'package:floating_menu_expendable/floating_menu_expendable.dart';
-import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 import 'package:get_storage/get_storage.dart';
+import 'package:flutter/material.dart';
 import 'package:url_launcher/url_launcher.dart';
 
 import '/core/services/api_client.dart';
@@ -35,7 +35,7 @@ class OurAppsController extends GetxController {
           fallbackUrl: ApiConstants.ourAppsGitLabUrl,
         );
 
-        return result.fold(
+        return await result.fold(
           (failure) {
             log(
               'Failed to fetch data: ${failure.message}',

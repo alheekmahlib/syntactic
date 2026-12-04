@@ -17,6 +17,7 @@ import '../../controllers/general_controller.dart';
 import '../../controllers/settings_controller.dart';
 import '../all_books/widgets/books_build.dart';
 import '../bookmark/screens/bookmarks_screen.dart';
+import '../dictionary/screens/dictionary_screen.dart';
 import '../home/screen/home_screen.dart';
 import '../search/screens/search_screen.dart';
 
@@ -51,6 +52,7 @@ class MainScreen extends StatelessWidget {
                   children: [
                     HomeScreen(),
                     BooksBuild(showAllBooks: true),
+                    DictionaryScreen(),
                     BookmarksScreen(),
                   ],
                 ),

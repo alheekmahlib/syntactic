@@ -63,6 +63,7 @@
     "placeholders": {}
   },
   "home": "হোম",
+  "dictionary": "অভিধান",
   "@home": {
     "type": "text",
     "placeholders": {}
@@ -461,6 +462,131 @@
   },
   "shareOptions": "শেয়ারিং অপশনস",
   "@shareOptions": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "dictionaryAskTitle": "অভিধান জিজ্ঞাসা করুন",
+  "@dictionaryAskTitle": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "dictionaryAskSubtitle": "একটি শব্দ বা প্রশ্ন লিখুন, আর অভিধানের পাঠ্যটি যেমন আছে তেমনই আপনাকে দেখানো হবে",
+  "@dictionaryAskSubtitle": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "dictionaryInputHint": "একটি শব্দ বা অর্থ সম্পর্কে জিজ্ঞাসা করুন…",
+  "@dictionaryInputHint": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "dictionaryConversations": "কথোপকথন",
+  "@dictionaryConversations": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "dictionaryNewChat": "নতুন কথোপকথন",
+  "@dictionaryNewChat": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "dictionaryToday": "আজ",
+  "@dictionaryToday": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "dictionaryYesterday": "গতকাল",
+  "@dictionaryYesterday": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "dictionaryOlder": "পুরনো",
+  "@dictionaryOlder": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "dictionaryShowFull": "সম্পূর্ণ এন্ট্রি দেখান",
+  "@dictionaryShowFull": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "dictionaryShowLess": "কম দেখান",
+  "@dictionaryShowLess": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "dictionaryShare": "শেয়ার",
+  "@dictionaryShare": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "dictionaryNotFound": "উপলব্ধ অভিধানগুলিতে মিলে যাওয়া কোনো এন্ট্রি খুঁজে পাইনি। অন্য একটি শব্দ চেষ্টা করুন, বা এটি তার মূল রূপে লিখুন।",
+  "@dictionaryNotFound": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "dictionaryError": "অনুসন্ধানের সময় একটি ত্রুটি ঘটেছে, আবার চেষ্টা করুন।",
+  "@dictionaryError": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "dictionaryOfflineMode": "স্থানীয় অনুসন্ধান",
+  "@dictionaryOfflineMode": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "dictionaryNoHistory": "এখনো কোনো সংরক্ষিত কথোপকথন নেই",
+  "@dictionaryNoHistory": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "dictionaryDeleteChat": "কথোপকথন মুছুন",
+  "@dictionaryDeleteChat": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "dictionaryInstallTitle": "অভিধান ডাটাবেস",
+  "@dictionaryInstallTitle": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "dictionaryInstallBody": "এই বিভাগটি ব্যবহার করতে একবার অভিধান ডাটাবেস ডাউনলোড করতে হবে (প্রায় ৩০ মেগাবাইট); এরপর এটি ইন্টারনেট ছাড়াই কাজ করবে।",
+  "@dictionaryInstallBody": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "dictionaryInstallButton": "ডাটাবেস ডাউনলোড করুন",
+  "@dictionaryInstallButton": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "dictionaryInstalling": "ডাউনলোড হচ্ছে…",
+  "@dictionaryInstalling": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "dictionaryInstallError": "ডাউনলোড ব্যর্থ হয়েছে। সংযোগ পরীক্ষা করে আবার চেষ্টা করুন।",
+  "@dictionaryInstallError": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "dictionarySuggestion1": "«الفؤاد» শব্দের অর্থ",
+  "@dictionarySuggestion1": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "dictionarySuggestion2": "«الجود» এবং «الكرم» এর মধ্যে পার্থক্য",
+  "@dictionarySuggestion2": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "dictionarySuggestion3": "«علم» এর মূল",
+  "@dictionarySuggestion3": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "dictionarySuggestion4": "«مدرسة» এর উৎপত্তি কী?",
+  "@dictionarySuggestion4": {
     "type": "text",
     "placeholders": {}
   }

@@ -1,5 +1,6 @@
-import 'package:flutter/material.dart';
+import 'package:gap/gap.dart';
 import 'package:get/get.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '/presentation/screens/audio_player/extensions/audio_download_extension.dart';
 import '../../../../core/utils/helpers/app_text_styles.dart';
@@ -48,7 +49,7 @@ class AudioDownloadProgress extends StatelessWidget {
                 fontSize: 14,
               ),
             ),
-            const SizedBox(height: 8.0),
+            const Gap(8.0),
             LinearProgressIndicator(
               value: progress,
               backgroundColor: Theme.of(context).colorScheme.surface,
@@ -56,7 +57,7 @@ class AudioDownloadProgress extends StatelessWidget {
                 Theme.of(context).colorScheme.primary,
               ),
             ),
-            const SizedBox(height: 4.0),
+            const Gap(4.0),
             Row(
               mainAxisAlignment: MainAxisAlignment.spaceBetween,
               children: [

@@ -37,5 +37,6 @@ List<String> onboardingTitle = <String>[
 List<Map<String, dynamic>> navBarList = [
   {'svgPath': SvgPath.svgHome, 'title': 'home'},
   {'svgPath': SvgPath.svgBooks, 'title': 'books'},
+  {'svgPath': 'assets/svg/dictionary_tab.svg', 'title': 'dictionary'},
   {'svgPath': SvgPath.svgBookmarkIcon, 'title': 'bookmark'},
 ];

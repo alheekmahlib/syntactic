@@ -101,7 +101,7 @@ class VerseImageCreator extends StatelessWidget {
 
         // إضافة مساحة صغيرة بين الشطرين
         // Add small space between the two parts
-        poemWidgets.add(const SizedBox(height: 6));
+        poemWidgets.add(const Gap(6));
 
         // إضافة الشطر الثاني (على اليسار) إذا كان موجود
         // Add second part (on the left) if exists
